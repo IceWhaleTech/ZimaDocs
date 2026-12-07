@@ -7,7 +7,7 @@ tip: Do not remove this front matter block. The description field is used for th
 ---
 ## Instructions
 
-To help protect your data during power outages or voltageZfluctuations, **ZimaOS  (version 1.5.3 and later)  supports a range of UPS (Uninterruptible Power Supply) devices** for safe shutdown and power monitoring.
+To help protect your data during power outages or voltage fluctuations, **ZimaOS  (version 1.5.3 and later)  supports a range of UPS (Uninterruptible Power Supply) devices** for safe shutdown and power monitoring.
 
 
 Currently, **ZimaOS only supports UPS devices that:**
