@@ -1,12 +1,12 @@
 ---
 title: Referencia de configuración RAID
-seo_title: "Configuración RAID en ZimaOS: explicación de RAID 0, 1, 5, 6 y JBOD"
-description: "Guía detallada de configuración RAID para ZimaOS. Explica RAID 0, 1, 5, 6 y JBOD con tablas comparativas, instrucciones paso a paso y respuestas a preguntas habituales."
+seo_title: "Configuración RAID en ZimaOS: explicación de RAID 0, 1, 5 y 6"
+description: "Guía detallada de configuración RAID para ZimaOS. Explica RAID 0, 1, 5 y 6 con tablas comparativas, instrucciones paso a paso y respuestas a preguntas habituales."
 type: Docs
 tip: Do not remove this front matter block. The description field is used for the article summary; if left empty, the first paragraph will be used instead.
 ---
 
-RAID combina varias unidades para mejorar la fiabilidad, el rendimiento o ambos. Distribuye los datos entre las unidades para permitir mayores velocidades de lectura y escritura, y mantiene los datos intactos aunque falle una unidad. JBOD simplemente une varios discos en un volumen continuo para aprovechar al máximo la capacidad total.
+RAID combina varias unidades para mejorar la fiabilidad, el rendimiento o ambos. Distribuye los datos entre las unidades para permitir mayores velocidades de lectura y escritura, y mantiene los datos intactos aunque falle una unidad.
 
 Si este tema es nuevo para ti y solo quieres saber qué configuración se adapta a tu situación, empieza por **[Configuración del almacenamiento](./storage-setup "Elige la configuración de almacenamiento y las opciones RAID que mejor se adapten a tus necesidades")**. Esa guía explica la decisión sin dar por sentado que ya tienes conocimientos. Esta página es la referencia técnica.
 
@@ -18,11 +18,9 @@ Esto es lo que significa cada nivel en términos sencillos.
 - **RAID 1 (seguro)**: duplica los datos en dos unidades. Si una falla, la otra sigue funcionando. Es sencillo y fiable, la opción clásica para un NAS doméstico. Por diseño, está limitado a dos unidades.
 - **RAID 5 (equilibrado)**: distribuye datos y paridad entre tres o más unidades. Tolera el fallo de una unidad, aprovecha el espacio de forma eficiente y permite crecer añadiendo unidades con el tiempo. Es la opción habitual para pequeñas empresas y bibliotecas en expansión.
 - **RAID 6 (estable)**: similar a RAID 5, pero con doble paridad. Tolera el fallo de dos unidades. Requiere cuatro o más unidades. Es adecuado para instalaciones en las que el tiempo de inactividad resulta costoso.
-- **JBOD**: concatena discos en un gran volumen sin redundancia. Ofrece la capacidad máxima, pero si falla un disco se pierde todo el volumen. En general, no lo recomendamos para datos importantes.
-
 Consulta la siguiente imagen para ver una comparación visual.
 
-![Resumen de las opciones RAID de ZimaOS con RAID 0, 1, 5, 6 y JBOD comparados lado a lado](https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png)
+![Resumen de las opciones RAID de ZimaOS con RAID 0, 1, 5 y 6 comparados lado a lado](/images/raid-options/raid-options-overview.webp)
 
 
 
@@ -47,7 +45,7 @@ RAID 5 es ideal para quienes buscan un equilibrio entre eficiencia de almacenami
 3.  Selecciona **RAID 5** y haz clic en **Siguiente**.
 
 
-![Menú de combinación de discos de ZimaOS con RAID 5 seleccionado entre las opciones RAID disponibles](https://manage.icewhale.io/api/static/docs/1755075589691_copyImage.png)
+![Menú de combinación de discos de ZimaOS con RAID 5 seleccionado entre las opciones RAID disponibles](/images/raid-options/raid5-selection.webp)
 
 4.  **Selecciona tres discos disponibles**. El sistema calculará la capacidad estimada; después, haz clic en **“Siguiente”**.
 

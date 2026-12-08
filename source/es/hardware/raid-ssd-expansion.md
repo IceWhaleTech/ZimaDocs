@@ -47,18 +47,6 @@ Después de instalar los SSD, puedes configurar RAID desde la interfaz web de Zi
 
 Para obtener más información sobre las opciones disponibles, consulta el **[Resumen de las opciones de RAID](../zimaos/raid-options)**.
 
-## Utilizar SSD como caché
-
-Si los HDD son el almacenamiento principal, puedes utilizar un SSD como caché de lectura y escritura para acelerar los archivos a los que accedes con frecuencia. En ZimaOS, la caché se configura por carpeta compartida:
-
-1. Abre **Storage > Shared Folders**.
-2. Selecciona una carpeta y haz clic en **Edit**.
-3. En **Cache**, elige el SSD en el menú desplegable.
-4. Define el modo de caché: writeback para obtener el máximo rendimiento o writethrough para priorizar la seguridad de los datos.
-5. Haz clic en **Save**.
-
-Un único SSD NVMe de 256 GB es suficiente como caché para la mayoría de los usos domésticos de un NAS. Para una configuración con varios usuarios y archivos multimedia de gran tamaño, considera una unidad de caché de 512 GB o 1 TB.
-
 ## Comprobar el estado de las unidades
 
 Los SSD admiten un número limitado de ciclos de escritura. ZimaOS muestra la información de estado en **Storage > Disks > [select drive] > Health**. Revísala periódicamente; si el nivel de desgaste se acerca al 80 %, planifica la sustitución de la unidad.

@@ -47,18 +47,6 @@ Once your SSDs are installed, you can set up RAID through the ZimaOS web interfa
 
 For more detail on RAID options, see **[RAID Options Overview](../zimaos/raid-options)**.
 
-## Using SSDs as Cache
-
-If you have HDDs as your main storage, you can use an SSD as a read/write cache to speed up frequently accessed files. In ZimaOS, this is configured per shared folder:
-
-1. Go to **Storage > Shared Folders**.
-2. Select a folder and click **Edit**.
-3. Under **Cache**, choose your SSD from the dropdown.
-4. Set the cache mode (writeback for best performance, writethrough for data safety).
-5. Click **Save**.
-
-A single 256 GB NVMe SSD is enough to cache most home NAS workloads. For a multi-user setup with large media files, consider a 512 GB or 1 TB cache drive.
-
 ## Checking Drive Health
 
 SSDs have a limited number of write cycles. ZimaOS shows drive health information under **Storage > Disks > [select drive] > Health**. Check this periodically — if the wear level approaches 80%, plan to replace the drive.

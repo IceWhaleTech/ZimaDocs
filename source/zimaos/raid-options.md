@@ -1,12 +1,12 @@
 ---
 title: RAID Configuration Reference
-seo_title: "ZimaOS RAID Configuration: RAID 0, 1, 5, 6, and JBOD Explained"
-description: “Detailed RAID configuration guide for ZimaOS. RAID 0, 1, 5, 6 and JBOD explained with comparison tables, step-by-step setup instructions, and answers to common questions.”
+seo_title: "ZimaOS RAID Configuration: RAID 0, 1, 5, and 6 Explained"
+description: "Detailed RAID configuration guide for ZimaOS. RAID 0, 1, 5, and 6 explained with comparison tables, step-by-step setup instructions, and answers to common questions."
 type: “Docs”
 tip: Do not remove this front matter block. The description field is used for the article summary; if left empty, the first paragraph will be used instead.
 ---
 
-RAID combines multiple drives to improve reliability, performance, or both. It distributes data across drives so that higher read and write speeds are possible, and data remains intact even if a drive fails. JBOD simply joins several disks into one continuous volume, making the most of the total capacity.
+RAID combines multiple drives to improve reliability, performance, or both. It distributes data across drives so that higher read and write speeds are possible, and data remains intact even if a drive fails.
 
 If you are new to this and just want to know which setup fits your situation, start with **[Storage Setup](./storage-setup "Choose your storage setup with RAID options matched to your needs")**. It walks through the decision without assuming prior knowledge. This page is the technical reference.
 
@@ -18,11 +18,9 @@ Here is what each level means in plain terms.
 - **RAID 1 (Safe)**: Mirrors data across two drives. One fails, the other keeps working. Simple and reliable. The classic home NAS choice. Limited to two drives by design.
 - **RAID 5 (Balanced)**: Spreads data and parity across three or more drives. Survives one drive failure, uses space efficiently, and can grow by adding drives over time. The go-to for small businesses and growing libraries.
 - **RAID 6 (Stability)**: Like RAID 5 but with double parity. Survives two drive failures. Requires four or more drives. For setups where downtime is expensive.
-- **JBOD**: Concatenates disks into one large volume with no redundancy. Maximum capacity, but if one disk fails, the entire volume is lost. We generally do not recommend it for important data.
-
 For a visual comparison, see the table below.
 
-![ZimaOS RAID options overview showing RAID 0, 1, 5, 6, and JBOD side by side for comparison](https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png)
+![ZimaOS RAID options overview showing RAID 0, 1, 5, and 6 side by side for comparison](/images/raid-options/raid-options-overview.webp)
 
   
 
@@ -47,7 +45,7 @@ RAID 5 is ideal for users seeking a balance of storage efficiency, performance, 
 3.  Select **RAID 5**, then click **Next**.
     
 
-![ZimaOS disk combination menu with RAID 5 selected among the available RAID options](https://manage.icewhale.io/api/static/docs/1755075589691_copyImage.png)
+![ZimaOS disk combination menu with RAID 5 selected among the available RAID options](/images/raid-options/raid5-selection.webp)
 
 4.  **Select three available disks**. The system will calculate the estimated capacity, then click **“Next.”**
     
