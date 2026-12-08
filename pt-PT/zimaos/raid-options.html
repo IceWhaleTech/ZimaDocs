@@ -2,7 +2,7 @@
 <html lang="pt-PT">
 <head prefix="og: http://ogp.me/ns#">
   <meta charset="utf-8">
-  <title>Configuração RAID no ZimaOS: explicação de RAID 0, 1, 5, 6 e JBOD | Zimaspace Docs</title>
+  <title>Configuração RAID no ZimaOS: explicação de RAID 0, 1, 5 e 6 | Zimaspace Docs</title>
   <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
@@ -87,27 +87,27 @@
   
   <!-- Open Graph -->
   
-  <meta name="description" content="Guia detalhado de configuração RAID para o ZimaOS. Explica RAID 0, 1, 5, 6 e JBOD com tabelas comparativas, instruções passo a passo e respostas a perguntas frequentes.">
+  <meta name="description" content="Guia detalhado de configuração RAID para o ZimaOS. Explica RAID 0, 1, 5 e 6 com tabelas comparativas, instruções passo a passo e respostas a perguntas frequentes.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Configuração RAID no ZimaOS: explicação de RAID 0, 1, 5, 6 e JBOD">
+<meta property="og:title" content="Configuração RAID no ZimaOS: explicação de RAID 0, 1, 5 e 6">
 <meta property="og:url" content="https://www.zimaspace.com/docs/pt-PT/zimaos/raid-options">
 <meta property="og:site_name" content="Zimaspace Docs">
-<meta property="og:description" content="Guia detalhado de configuração RAID para o ZimaOS. Explica RAID 0, 1, 5, 6 e JBOD com tabelas comparativas, instruções passo a passo e respostas a perguntas frequentes.">
+<meta property="og:description" content="Guia detalhado de configuração RAID para o ZimaOS. Explica RAID 0, 1, 5 e 6 com tabelas comparativas, instruções passo a passo e respostas a perguntas frequentes.">
 <meta property="og:locale" content="pt_PT">
-<meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png">
+<meta property="og:image" content="https://www.zimaspace.com/docs/images/raid-options/raid-options-overview.webp">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075586219_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075587914_copyImage.png">
-<meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075589691_copyImage.png">
+<meta property="og:image" content="https://www.zimaspace.com/docs/images/raid-options/raid5-selection.webp">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075591241_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075592784_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075594884_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075596383_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075597233_copyImage.png">
-<meta property="article:published_time" content="2026-12-03T03:31:49.463Z">
-<meta property="article:modified_time" content="2026-12-03T03:31:49.463Z">
+<meta property="article:published_time" content="2026-12-08T07:04:24.015Z">
+<meta property="article:modified_time" content="2026-12-08T07:04:24.015Z">
 <meta property="article:author" content="ZimaSpace">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png">
+<meta name="twitter:image" content="https://www.zimaspace.com/docs/images/raid-options/raid-options-overview.webp">
 <meta name="twitter:site" content="zimaboard">
 <meta property="fb:admins" content="298662541343433">
   
@@ -125,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@context": "https://schema.org",
       "@type": "TechArticle",
       "headline": "Referência de configuração RAID",
-      "description": "Guia detalhado de configuração RAID para o ZimaOS. Explica RAID 0, 1, 5, 6 e JBOD com tabelas comparativas, instruções passo a passo e respostas a perguntas frequentes.",
+      "description": "Guia detalhado de configuração RAID para o ZimaOS. Explica RAID 0, 1, 5 e 6 com tabelas comparativas, instruções passo a passo e respostas a perguntas frequentes.",
       
       "author": {
         "@type": "Organization",
@@ -140,7 +140,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "url": "https://www.zimaspace.com/docs/logo.svg"
         }
       },
-      "datePublished": "2026-12-03T03:31:49.463Z"
+      "datePublished": "2026-12-08T07:04:24.015Z"
     }
   </script>
 
@@ -379,18 +379,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </header>
 
     <div class="doc-article__body" itemprop="articleBody">
-      <p>O RAID combina várias unidades para melhorar a fiabilidade, o desempenho ou ambos. Distribui os dados entre as unidades para permitir maiores velocidades de leitura e escrita, mantendo-os intactos mesmo que uma unidade falhe. O JBOD limita-se a unir vários discos num volume contínuo, aproveitando ao máximo a capacidade total.</p>
+      <p>O RAID combina várias unidades para melhorar a fiabilidade, o desempenho ou ambos. Distribui os dados entre as unidades para permitir maiores velocidades de leitura e escrita, mantendo-os intactos mesmo que uma unidade falhe.</p>
 <p>Se este tema for novo para si e apenas pretender saber qual configuração se adequa à sua situação, comece por <strong><a href="./storage-setup" title="Escolher a configuração de armazenamento com opções RAID adequadas às suas necessidades" class="doc-link">Configuração de armazenamento</a></strong>. Esse guia apresenta a decisão sem pressupor conhecimentos prévios. Esta página é a referência técnica.</p>
 <h2 id="O-que-faz-cada-opcao" class="article-heading">O que faz cada opção<a class="article-anchor" href="#O-que-faz-cada-opcao" aria-hidden="true"></a></h2><p>Em termos simples, cada nível significa o seguinte.</p>
 <ul class="doc-dots">
 <li><strong>RAID 0 (rápido)</strong>: distribui os dados pelas unidades para obter a máxima velocidade e capacidade. Não oferece redundância. Se uma unidade falhar, todos os dados são perdidos. É adequado para dados temporários ou quando a velocidade é mais importante do que a segurança.</li>
 <li><strong>RAID 1 (seguro)</strong>: espelha os dados em duas unidades. Se uma falhar, a outra continua a funcionar. É simples, fiável e a opção clássica para um NAS doméstico. Por definição, está limitado a duas unidades.</li>
 <li><strong>RAID 5 (equilibrado)</strong>: distribui dados e paridade por três ou mais unidades. Tolera a falha de uma unidade, utiliza o espaço de forma eficiente e permite crescer através da adição de unidades ao longo do tempo. É a opção habitual para pequenas empresas e bibliotecas em crescimento.</li>
-<li><strong>RAID 6 (estável)</strong>: semelhante ao RAID 5, mas com paridade dupla. Tolera a falha de duas unidades. Requer quatro ou mais unidades. É indicado para configurações em que o tempo de inatividade tem um custo elevado.</li>
-<li><strong>JBOD</strong>: concatena os discos num grande volume sem redundância. Oferece a capacidade máxima, mas, se um disco falhar, perde-se todo o volume. Em geral, não o recomendamos para dados importantes.</li>
+<li><strong>RAID 6 (estável)</strong>: semelhante ao RAID 5, mas com paridade dupla. Tolera a falha de duas unidades. Requer quatro ou mais unidades. É indicado para configurações em que o tempo de inatividade tem um custo elevado.<br>Consulte a imagem abaixo para obter uma comparação visual.</li>
 </ul>
-<p>Consulte a imagem abaixo para obter uma comparação visual.</p>
-<p class="doc-figures"><span class="doc-figure-frame"><img src="https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png" alt="Visão geral das opções RAID do ZimaOS com RAID 0, 1, 5, 6 e JBOD lado a lado para comparação"></span></p>
+<p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/raid-options/raid-options-overview.webp" alt="Visão geral das opções RAID do ZimaOS com RAID 0, 1, 5 e 6 lado a lado para comparação"></span></p>
 <h2 id="Passos-detalhados-para-criar-RAID-5" class="article-heading">Passos detalhados para criar RAID 5<a class="article-anchor" href="#Passos-detalhados-para-criar-RAID-5" aria-hidden="true"></a></h2><p>O RAID 5 é ideal para quem procura um equilíbrio entre eficiência de armazenamento, desempenho e proteção contra a falha de uma unidade. Requer pelo menos três discos. Segue-se um guia passo a passo para criar um conjunto RAID 5 através da interface atualizada do ZimaOS.</p>
 <ol class="doc-steps">
 <li>Abra <strong>Definições &gt; Armazenamento</strong>. Verá uma lista dos discos atuais e das operações disponíveis.</li>
@@ -403,7 +401,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <ol start="3" class="doc-steps">
 <li>Selecione <strong>RAID 5</strong> e clique em <strong>Seguinte</strong>.</li>
 </ol>
-<p class="doc-figures"><span class="doc-figure-frame"><img src="https://manage.icewhale.io/api/static/docs/1755075589691_copyImage.png" alt="Menu de combinação de discos do ZimaOS com RAID 5 selecionado entre as opções RAID disponíveis"></span></p>
+<p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/raid-options/raid5-selection.webp" alt="Menu de combinação de discos do ZimaOS com RAID 5 selecionado entre as opções RAID disponíveis"></span></p>
 <ol start="4" class="doc-steps">
 <li><strong>Selecione três discos disponíveis</strong>. O sistema calculará a capacidade estimada; depois, clique em <strong>“Seguinte”</strong>.</li>
 </ol>
@@ -432,7 +430,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <footer class="article-footer">
-      <time class="article-footer-updated" datetime="2026-12-03T03:31:49.463Z" itemprop="dateModified">Última atualização: 2026-12-03</time>
+      <time class="article-footer-updated" datetime="2026-12-08T07:04:24.015Z" itemprop="dateModified">Última atualização: 2026-12-08</time>
       <nav class="doc-pagenav"><a class="doc-pagenav__item doc-pagenav__item--prev" href="/docs/pt-PT/zimaos/storage-setup"><span class="doc-pagenav__label"><span class="doc-pagenav__arrow" aria-hidden="true"></span>Anterior</span><span class="doc-pagenav__title">Configuração do armazenamento</span></a><a class="doc-pagenav__item doc-pagenav__item--next" href="/docs/pt-PT/zimaos/docker-app-paths"><span class="doc-pagenav__label">Seguinte<span class="doc-pagenav__arrow" aria-hidden="true"></span></span><span class="doc-pagenav__title">Caminhos de armazenamento das apps</span></a></nav>
     </footer>
   </main>

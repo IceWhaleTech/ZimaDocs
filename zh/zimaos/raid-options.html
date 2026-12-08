@@ -2,7 +2,7 @@
 <html lang="zh">
 <head prefix="og: http://ogp.me/ns#">
   <meta charset="utf-8">
-  <title>ZimaOS RAID 配置：RAID 0、1、5、6 和 JBOD 详解 | Zimaspace Docs</title>
+  <title>ZimaOS RAID 配置：RAID 0、1、5、6 详解 | Zimaspace Docs</title>
   <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
@@ -87,27 +87,27 @@
   
   <!-- Open Graph -->
   
-  <meta name="description" content="详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6 及 JBOD。">
+  <meta name="description" content="详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ZimaOS RAID 配置：RAID 0、1、5、6 和 JBOD 详解">
+<meta property="og:title" content="ZimaOS RAID 配置：RAID 0、1、5、6 详解">
 <meta property="og:url" content="https://www.zimaspace.com/docs/zh/zimaos/raid-options">
 <meta property="og:site_name" content="Zimaspace Docs">
-<meta property="og:description" content="详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6 及 JBOD。">
+<meta property="og:description" content="详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6。">
 <meta property="og:locale">
-<meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png">
+<meta property="og:image" content="https://www.zimaspace.com/docs/images/raid-options/raid-options-overview.webp">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075586219_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075587914_copyImage.png">
-<meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075589691_copyImage.png">
+<meta property="og:image" content="https://www.zimaspace.com/docs/images/raid-options/raid5-selection.webp">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075591241_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075592784_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075594884_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075596383_copyImage.png">
 <meta property="og:image" content="https://manage.icewhale.io/api/static/docs/1755075597233_copyImage.png">
-<meta property="article:published_time" content="2026-12-03T03:31:49.472Z">
-<meta property="article:modified_time" content="2026-12-03T03:31:49.472Z">
+<meta property="article:published_time" content="2026-12-08T07:04:24.025Z">
+<meta property="article:modified_time" content="2026-12-08T07:04:24.025Z">
 <meta property="article:author" content="ZimaSpace">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png">
+<meta name="twitter:image" content="https://www.zimaspace.com/docs/images/raid-options/raid-options-overview.webp">
 <meta name="twitter:site" content="zimaboard">
 <meta property="fb:admins" content="298662541343433">
   
@@ -125,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@context": "https://schema.org",
       "@type": "TechArticle",
       "headline": "RAID 配置参考",
-      "description": "详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6 及 JBOD。",
+      "description": "详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6。",
       
       "author": {
         "@type": "Organization",
@@ -140,7 +140,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "url": "https://www.zimaspace.com/docs/logo.svg"
         }
       },
-      "datePublished": "2026-12-03T03:31:49.472Z"
+      "datePublished": "2026-12-08T07:04:24.025Z"
     }
   </script>
 
@@ -379,18 +379,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </header>
 
     <div class="doc-article__body" itemprop="articleBody">
-      <p>RAID 将多块硬盘组合起来，以提升可靠性、性能，或同时提升两者。它会将数据分布到多块硬盘上，从而实现更高的读写速度，并在一块硬盘发生故障时保持数据完整。JBOD 则只是将多块硬盘连接成一个连续卷，最大限度利用总容量。</p>
+      <p>RAID 将多块硬盘组合起来，以提升可靠性、性能，或同时提升两者。它会将数据分布到多块硬盘上，从而实现更高的读写速度，并在一块硬盘发生故障时保持数据完整。</p>
 <p>如果你刚接触这些概念，只想知道哪种配置适合自己的场景，请先阅读**<a href="./storage-setup" title="根据你的需求选择合适的 RAID 和存储配置" class="doc-link">存储设置</a>**。该页面不要求任何预备知识，会引导你完成选择。本页则是技术参考。</p>
 <h2 id="各选项的作用" class="article-heading">各选项的作用<a class="article-anchor" href="#各选项的作用" aria-hidden="true"></a></h2><p>用简单的方式解释，每个级别的含义如下。</p>
 <ul class="doc-dots">
 <li><strong>RAID 0（快速）</strong>：将数据分散到多块硬盘上，以获得最大速度和容量。不提供冗余；只要一块硬盘故障，所有数据都会丢失。适合临时数据，或速度比安全性更重要的场景。</li>
 <li><strong>RAID 1（安全）</strong>：在两块硬盘上镜像数据。一块故障时，另一块仍可继续工作。简单可靠，是家庭 NAS 的经典选择。按照设计，它仅限两块硬盘。</li>
 <li><strong>RAID 5（均衡）</strong>：将数据和奇偶校验分布在三块或更多硬盘上。可承受一块硬盘故障，空间利用率较高，还能通过逐步添加硬盘进行扩容。适合小型企业和不断增长的资料库。</li>
-<li><strong>RAID 6（稳定）</strong>：与 RAID 5 类似，但使用双重奇偶校验，可承受两块硬盘故障。需要四块或更多硬盘。适合无法承受长时间停机的场景。</li>
-<li><strong>JBOD</strong>：将多块硬盘串联成一个大卷，不提供冗余。容量最大，但只要一块硬盘故障，整个卷都会丢失。我们通常不建议将它用于重要数据。</li>
+<li><strong>RAID 6（稳定）</strong>：与 RAID 5 类似，但使用双重奇偶校验，可承受两块硬盘故障。需要四块或更多硬盘。适合无法承受长时间停机的场景。<br>下图提供了直观对比。</li>
 </ul>
-<p>下图提供了直观对比。</p>
-<p class="doc-figures"><span class="doc-figure-frame"><img src="https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png" alt="ZimaOS RAID 选项概览，将 RAID 0、1、5、6 和 JBOD 并列比较"></span></p>
+<p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/raid-options/raid-options-overview.webp" alt="ZimaOS RAID 选项概览，将 RAID 0、1、5、6 并列比较"></span></p>
 <h2 id="创建-RAID-5-的详细步骤" class="article-heading">创建 RAID 5 的详细步骤<a class="article-anchor" href="#创建-RAID-5-的详细步骤" aria-hidden="true"></a></h2><p>RAID 5 适合希望在存储效率、性能和单盘故障保护之间取得平衡的用户。它至少需要三块硬盘。下面介绍如何使用更新后的 ZimaOS 界面创建 RAID 5 阵列。</p>
 <ol class="doc-steps">
 <li>打开<strong>设置 &gt; 存储</strong>。你会看到当前硬盘和可用操作的列表。</li>
@@ -403,7 +401,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <ol start="3" class="doc-steps">
 <li>选择 <strong>RAID 5</strong>，然后点击<strong>下一步</strong>。</li>
 </ol>
-<p class="doc-figures"><span class="doc-figure-frame"><img src="https://manage.icewhale.io/api/static/docs/1755075589691_copyImage.png" alt="ZimaOS 硬盘组合菜单，在可用 RAID 选项中选择了 RAID 5"></span></p>
+<p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/raid-options/raid5-selection.webp" alt="ZimaOS 硬盘组合菜单，在可用 RAID 选项中选择了 RAID 5"></span></p>
 <ol start="4" class="doc-steps">
 <li><strong>选择三块可用硬盘</strong>。系统会计算预计容量，然后点击<strong>“下一步”</strong>。</li>
 </ol>
@@ -432,7 +430,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <footer class="article-footer">
-      <time class="article-footer-updated" datetime="2026-12-03T03:31:49.472Z" itemprop="dateModified">最后更新：2026-12-03</time>
+      <time class="article-footer-updated" datetime="2026-12-08T07:04:24.025Z" itemprop="dateModified">最后更新：2026-12-08</time>
       <nav class="doc-pagenav"><a class="doc-pagenav__item doc-pagenav__item--prev" href="/docs/zh/zimaos/storage-setup"><span class="doc-pagenav__label"><span class="doc-pagenav__arrow" aria-hidden="true"></span>上一篇</span><span class="doc-pagenav__title">存储设置</span></a><a class="doc-pagenav__item doc-pagenav__item--next" href="/docs/zh/zimaos/docker-app-paths"><span class="doc-pagenav__label">下一篇<span class="doc-pagenav__arrow" aria-hidden="true"></span></span><span class="doc-pagenav__title">应用存储路径</span></a></nav>
     </footer>
   </main>
