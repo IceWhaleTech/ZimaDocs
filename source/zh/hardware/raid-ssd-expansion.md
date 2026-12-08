@@ -47,18 +47,6 @@ NVMe 的延迟远低于 SATA，因此 M.2 插槽更适合安装缓存盘。2.5 �
 
 有关 RAID 选项的更多信息，请参阅 **[RAID 选项概览](../zimaos/raid-options)**。
 
-## 将 SSD 用作缓存
-
-如果使用 HDD 作为主存储，可以将 SSD 配置为读写缓存，加快常用文件的访问速度。在 ZimaOS 中，缓存需要按共享文件夹进行设置：
-
-1. 进入 **Storage > Shared Folders**。
-2. 选择一个文件夹，然后单击 **Edit**。
-3. 在 **Cache** 下拉菜单中选择 SSD。
-4. 设置缓存模式：writeback 可提供最佳性能，writethrough 则更注重数据安全。
-5. 单击 **Save**。
-
-对于大多数家庭 NAS 工作负载，一块 256 GB NVMe SSD 足以承担缓存任务。如果有多个用户并需要处理大型媒体文件，可以考虑使用 512 GB 或 1 TB 缓存盘。
-
 ## 检查硬盘健康状态
 
 SSD 的写入周期有限。ZimaOS 会在 **Storage > Disks > [select drive] > Health** 中显示硬盘健康信息。请定期检查；如果磨损程度接近 80%，应计划更换硬盘。

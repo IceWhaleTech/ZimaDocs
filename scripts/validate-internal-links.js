@@ -12,7 +12,7 @@ const {
   walkFiles
 } = require('./validation-utils');
 
-const ASSET_EXTENSIONS = /\.(?:png|jpe?g|gif|svg|webp|ico|css|js|json|xml|txt|pdf|zip|mp4|webm|woff2?|ttf)$/i;
+const ASSET_EXTENSIONS = /\.(?:png|jpe?g|gif|svg|webp|ico|css|js|json|xml|txt|pdf|zip|mp4|webm|woff2?|ttf|sh)$/i;
 const LEGACY_PATH = /^\/docs\/(?:zimacube|zimaboard|zimablade|docs|faq|knowledge)(?:\/|$)|\/(?:guides|playground|dev|more)-overview(?:\/|$)|\/hardware-hub(?:\/|$)/i;
 
 function resolveHref(href, pageCanonical, pageIsLanding) {

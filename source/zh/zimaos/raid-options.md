@@ -1,12 +1,12 @@
 ---
 title: RAID 配置参考
-seo_title: "ZimaOS RAID 配置：RAID 0、1、5、6 和 JBOD 详解"
-description: "详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6 及 JBOD。"
+seo_title: "ZimaOS RAID 配置：RAID 0、1、5、6 详解"
+description: "详细介绍 ZimaOS 的 RAID 配置。通过对比表、分步设置说明和常见问题解答，讲解 RAID 0、1、5、6。"
 type: Docs
 tip: Do not remove this front matter block. The description field is used for the article summary; if left empty, the first paragraph will be used instead.
 ---
 
-RAID 将多块硬盘组合起来，以提升可靠性、性能，或同时提升两者。它会将数据分布到多块硬盘上，从而实现更高的读写速度，并在一块硬盘发生故障时保持数据完整。JBOD 则只是将多块硬盘连接成一个连续卷，最大限度利用总容量。
+RAID 将多块硬盘组合起来，以提升可靠性、性能，或同时提升两者。它会将数据分布到多块硬盘上，从而实现更高的读写速度，并在一块硬盘发生故障时保持数据完整。
 
 如果你刚接触这些概念，只想知道哪种配置适合自己的场景，请先阅读**[存储设置](./storage-setup "根据你的需求选择合适的 RAID 和存储配置")**。该页面不要求任何预备知识，会引导你完成选择。本页则是技术参考。
 
@@ -18,11 +18,9 @@ RAID 将多块硬盘组合起来，以提升可靠性、性能，或同时提升
 - **RAID 1（安全）**：在两块硬盘上镜像数据。一块故障时，另一块仍可继续工作。简单可靠，是家庭 NAS 的经典选择。按照设计，它仅限两块硬盘。
 - **RAID 5（均衡）**：将数据和奇偶校验分布在三块或更多硬盘上。可承受一块硬盘故障，空间利用率较高，还能通过逐步添加硬盘进行扩容。适合小型企业和不断增长的资料库。
 - **RAID 6（稳定）**：与 RAID 5 类似，但使用双重奇偶校验，可承受两块硬盘故障。需要四块或更多硬盘。适合无法承受长时间停机的场景。
-- **JBOD**：将多块硬盘串联成一个大卷，不提供冗余。容量最大，但只要一块硬盘故障，整个卷都会丢失。我们通常不建议将它用于重要数据。
-
 下图提供了直观对比。
 
-![ZimaOS RAID 选项概览，将 RAID 0、1、5、6 和 JBOD 并列比较](https://manage.icewhale.io/api/static/docs/1755075585086_copyImage.png)
+![ZimaOS RAID 选项概览，将 RAID 0、1、5、6 并列比较](/images/raid-options/raid-options-overview.webp)
 
 
 
@@ -47,7 +45,7 @@ RAID 5 适合希望在存储效率、性能和单盘故障保护之间取得平�
 3.  选择 **RAID 5**，然后点击**下一步**。
 
 
-![ZimaOS 硬盘组合菜单，在可用 RAID 选项中选择了 RAID 5](https://manage.icewhale.io/api/static/docs/1755075589691_copyImage.png)
+![ZimaOS 硬盘组合菜单，在可用 RAID 选项中选择了 RAID 5](/images/raid-options/raid5-selection.webp)
 
 4.  **选择三块可用硬盘**。系统会计算预计容量，然后点击**“下一步”**。
 
