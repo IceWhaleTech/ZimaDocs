@@ -22,7 +22,6 @@ tip: このフロントマターブロックは削除しないでください。
 - **[Thunderbolt 接続の問題](./thunderbolt-connection-problem "ZimaCube の Thunderbolt 接続を修復する")** — 接続を確立できない場合の対処です
 - **[アカウント初期化の失敗](./account-initialization-failed "ZimaOS のアカウント設定が止まる問題を解決する")** — 初期設定が完了しない場合に使用します
 - **[工場出荷状態へ復元](./restore-factory-settings "ZimaBoard を工場出荷時の設定へ戻す")** — ZimaBoard をリセットします
-- **[BIOS アップグレード](./bios-upgrade "ZimaBoard のマザーボード BIOS を更新する")** — ZimaBoard の BIOS を更新します
 - **[IP アドレスを確認](./find-ip-address "接続できないときに端末の IP アドレスを探す")** — ネットワーク上の端末を見つけます
 
 ## リファレンス

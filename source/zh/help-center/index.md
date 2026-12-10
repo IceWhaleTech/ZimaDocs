@@ -22,7 +22,6 @@ tip: 请勿删除此前置信息块。description 字段用于文章摘要；如
 - **[Thunderbolt 连接问题](./thunderbolt-connection-problem "解决 ZimaCube 的 Thunderbolt 连接故障")** — Thunderbolt 无法建立连接时的处理方法
 - **[账户初始化失败](./account-initialization-failed "解决 ZimaOS 账户初始化卡住的问题")** — 修复账户设置无法完成的问题
 - **[恢复出厂设置](./restore-factory-settings "将 ZimaBoard 恢复为出厂默认设置")** — 重置 ZimaBoard
-- **[升级 BIOS](./bios-upgrade "分步更新 ZimaBoard 主板 BIOS")** — 更新 ZimaBoard BIOS
 - **[查找 IP 地址](./find-ip-address "无法连接时查找设备 IP 地址")** — 无法连接时定位设备
 
 ## 参考资料
