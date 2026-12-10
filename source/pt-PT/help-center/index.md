@@ -22,7 +22,6 @@ Selecione o problema correspondente. Cada guia explica a solução passo a passo
 - **[Problema de ligação Thunderbolt](./thunderbolt-connection-problem "Resolva falhas de ligação Thunderbolt")** — recupere uma ligação que não é estabelecida
 - **[Falha na inicialização da conta](./account-initialization-failed "Resolva bloqueios durante a configuração da conta")** — conclua a inicialização do ZimaOS
 - **[Restaurar definições de fábrica](./restore-factory-settings "Reponha o ZimaBoard para a configuração de fábrica")** — reinicie o ZimaBoard
-- **[Atualizar a BIOS](./bios-upgrade "Atualize a BIOS da placa do ZimaBoard")** — instale novo firmware
 - **[Encontrar o endereço IP](./find-ip-address "Localize o IP do dispositivo quando não consegue ligar-se")** — encontre o dispositivo na rede
 
 ## Referência

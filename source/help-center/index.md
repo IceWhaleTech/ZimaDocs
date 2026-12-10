@@ -22,7 +22,6 @@ Find your symptom below. Each guide walks through the fix step by step.
 - **[Thunderbolt Connection Issue](./thunderbolt-connection-problem "Fix Thunderbolt connection problems on your ZimaCube")** — when Thunderbolt does not link up
 - **[Account Init Failed](./account-initialization-failed "Fix ZimaOS account setup when initialization gets stuck")** — fix account setup that gets stuck
 - **[Restore Factory Settings](./restore-factory-settings "Reset your ZimaBoard to factory default settings with this guide")** — reset ZimaBoard to defaults
-- **[BIOS Upgrade](./bios-upgrade "Update the motherboard BIOS on your ZimaBoard step by step")** — update the motherboard BIOS on ZimaBoard
 - **[Find IP Address](./find-ip-address "Find your device IP address when you cannot connect")** — locate your device when you cannot connect
 
 ## Reference
