@@ -47,13 +47,13 @@ tip: Do not remove this front matter block. The description field is used for th
 在 **ZimaOS 宿主机终端或 SSH 会话**中运行以下命令：
 
 ```bash
-docker ps
+sudo docker ps
 ```
 
 找到 Emby 容器名称，然后运行以下命令，将 `emby` 替换为实际名称：
 
 ```bash
-docker top emby -eo user,pid,uid,gid,cmd
+sudo docker top emby -eo user,pid,uid,gid,cmd
 ```
 
 找到包含 `EmbyServer` 的进程，记下它的 UID 和 GID。

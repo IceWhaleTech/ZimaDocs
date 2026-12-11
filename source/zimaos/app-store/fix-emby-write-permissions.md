@@ -47,13 +47,13 @@ As shown in the screenshot, both **EmbyMedia** and **EmbyBackups** are owned by 
 Run the following command in the **ZimaOS host terminal or an SSH session**:
 
 ```bash
-docker ps
+sudo docker ps
 ```
 
 Find the Emby container name, then run the following command, replacing `emby` with the actual name:
 
 ```bash
-docker top emby -eo user,pid,uid,gid,cmd
+sudo docker top emby -eo user,pid,uid,gid,cmd
 ```
 
 Locate the process containing `EmbyServer` and note its UID and GID.

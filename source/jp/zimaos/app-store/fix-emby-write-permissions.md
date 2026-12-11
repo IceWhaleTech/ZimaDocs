@@ -47,13 +47,13 @@ ZimaOS の Emby にハードドライブ上のメディアフォルダやバッ�
 **ZimaOS ホストのターミナルまたは SSH セッション**で、次のコマンドを実行します。
 
 ```bash
-docker ps
+sudo docker ps
 ```
 
 Emby コンテナの名前を確認し、`emby` を実際の名前に置き換えて次のコマンドを実行します。
 
 ```bash
-docker top emby -eo user,pid,uid,gid,cmd
+sudo docker top emby -eo user,pid,uid,gid,cmd
 ```
 
 `EmbyServer` を含むプロセスを探し、その UID と GID を控えます。
