@@ -18,7 +18,7 @@ Esta guía te muestra cómo **conectar**, **habilitar** y **configurar** una UPS
 ## Requisitos  
 Antes de comenzar, prepara:  
 - Un NAS o servidor que ejecute ZimaOS v1.5.3 o posterior  
-- Una UPS compatible con USB que pueda comunicarse a través de USB (Por ejemplo, modelos comunes de consumo como APC o Santak que soportan USB)  
+- Una UPS compatible con USB que pueda comunicarse a través de USB y funcione con el controlador `usbhid-ups` (Por ejemplo, modelos comunes de consumo como APC o Santak que soportan USB). Consulta la [lista de compatibilidad de UPS](../hardware/ups-compatibility-list).  
 ---  
 ## Paso 1 – Conectar el hardware de la UPS  
 ![Los dispositivos ZimaOS se conectan a las unidades UPS mediante un cable USB y un adaptador de corriente, que se enchufan en tomas de corriente estándar.](https://manage.icewhale.io/api/static/docs/1766748897632_image.png)  
@@ -39,6 +39,9 @@ Verás campos como:
 |-----------------|-------------|
 | **Tipo de UPS** | Selecciona el método de comunicación. Actualmente, ZimaOS solo soporta **USB-UPS**. |
 | **Dispositivo UPS** | Selecciona el modelo de UPS que ZimaOS ha detectado. |  
+
+**Si tu UPS no aparece en la lista:** ZimaOS solo muestra las UPS que usan el controlador `usbhid-ups`. Muchas UPS económicas usan el protocolo Megatec/Q1 a través de un chip USB a serie (por ejemplo, ID USB `0665:5161`) y necesitan otro controlador (`nutdrv_qx`). Con una UPS así, la ventana muestra **No available options** y ZimaOS no puede gestionarla desde la interfaz web.
+
 ---  
 ## Paso 4 – Configurar el comportamiento en caso de corte de energía  
 En la misma ventana de configuración de la UPS, puedes decidir qué debe hacer ZimaOS cuando ocurra un corte de energía.  
