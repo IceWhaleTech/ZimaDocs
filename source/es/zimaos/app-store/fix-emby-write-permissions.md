@@ -47,13 +47,13 @@ Como se muestra en la captura de pantalla, tanto **EmbyMedia** como **EmbyBackup
 Ejecuta el siguiente comando en el **terminal del host ZimaOS o en una sesión SSH**:
 
 ```bash
-docker ps
+sudo docker ps
 ```
 
 Busca el nombre del contenedor de Emby y ejecuta el siguiente comando, sustituyendo `emby` por el nombre real:
 
 ```bash
-docker top emby -eo user,pid,uid,gid,cmd
+sudo docker top emby -eo user,pid,uid,gid,cmd
 ```
 
 Localiza el proceso que contiene `EmbyServer` y anota su UID y GID.
