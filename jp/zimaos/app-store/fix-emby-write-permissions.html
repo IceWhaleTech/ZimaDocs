@@ -97,8 +97,8 @@
 <meta property="og:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-host-mounts.webp">
 <meta property="og:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-root-ownership.webp">
 <meta property="og:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-process-uid-gid.webp">
-<meta property="article:published_time" content="2026-12-10T09:25:48.246Z">
-<meta property="article:modified_time" content="2026-12-10T09:25:48.246Z">
+<meta property="article:published_time" content="2026-12-11T11:01:51.706Z">
+<meta property="article:modified_time" content="2026-12-11T11:01:51.706Z">
 <meta property="article:author" content="ZimaSpace">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-host-mounts.webp">
@@ -134,7 +134,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "url": "https://www.zimaspace.com/docs/logo.svg"
         }
       },
-      "datePublished": "2026-12-10T09:25:48.246Z"
+      "datePublished": "2026-12-11T11:01:51.706Z"
     }
   </script>
 
@@ -397,10 +397,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/app-store/emby-permissions-root-ownership.webp" alt="EmbyMedia と EmbyBackups の所有者が root、権限が 755 であることを示すホストのターミナル"></span></p>
 <p>スクリーンショットのとおり、<strong>EmbyMedia</strong> と <strong>EmbyBackups</strong> はどちらも <strong>root</strong> が所有し、権限は <strong>755</strong> です。これは root だけが書き込みできることを意味します。Emby が別のユーザーとして実行されている場合、これらのディレクトリに NFO ファイル、ポスター、バックアップを保存できません。</p>
 <h3 id="2-Emby-が使用する-UID-x2F-GID-を特定する" class="article-heading">2. Emby が使用する UID&#x2F;GID を特定する<a class="article-anchor" href="#2-Emby-が使用する-UID-x2F-GID-を特定する" aria-hidden="true"></a></h3><p><strong>ZimaOS ホストのターミナルまたは SSH セッション</strong>で、次のコマンドを実行します。</p>
-<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">docker ps</span><br></pre></td></tr></table></div></figure>
+<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">sudo docker ps</span><br></pre></td></tr></table></div></figure>
 
 <p>Emby コンテナの名前を確認し、<code class="chip">emby</code> を実際の名前に置き換えて次のコマンドを実行します。</p>
-<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">docker top emby -eo user,pid,uid,gid,cmd</span><br></pre></td></tr></table></div></figure>
+<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">sudo docker top emby -eo user,pid,uid,gid,cmd</span><br></pre></td></tr></table></div></figure>
 
 <p><code class="chip">EmbyServer</code> を含むプロセスを探し、その UID と GID を控えます。</p>
 <p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/app-store/emby-permissions-process-uid-gid.webp" alt="Emby コンテナのプロセス一覧で EmbyServer プロセスの UID 1000 と GID 100 を強調表示した画面"></span></p>
@@ -413,7 +413,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <footer class="article-footer">
-      <time class="article-footer-updated" datetime="2026-12-10T09:25:48.246Z" itemprop="dateModified">最終更新日: 2026-12-10</time>
+      <time class="article-footer-updated" datetime="2026-12-11T11:01:51.706Z" itemprop="dateModified">最終更新日: 2026-12-11</time>
       <nav class="doc-pagenav"><a class="doc-pagenav__item doc-pagenav__item--prev" href="/docs/jp/zimaos/app-store/setup-emby-server"><span class="doc-pagenav__label"><span class="doc-pagenav__arrow" aria-hidden="true"></span>前へ</span><span class="doc-pagenav__title">Emby サーバー</span></a><a class="doc-pagenav__item doc-pagenav__item--next" href="/docs/jp/zimaos/app-store/komga-setup"><span class="doc-pagenav__label">次へ<span class="doc-pagenav__arrow" aria-hidden="true"></span></span><span class="doc-pagenav__title">Komga</span></a></nav>
     </footer>
   </main>

@@ -97,8 +97,8 @@
 <meta property="og:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-host-mounts.webp">
 <meta property="og:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-root-ownership.webp">
 <meta property="og:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-process-uid-gid.webp">
-<meta property="article:published_time" content="2026-12-10T09:25:48.261Z">
-<meta property="article:modified_time" content="2026-12-10T09:25:48.261Z">
+<meta property="article:published_time" content="2026-12-11T11:01:51.729Z">
+<meta property="article:modified_time" content="2026-12-11T11:01:51.729Z">
 <meta property="article:author" content="ZimaSpace">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://www.zimaspace.com/docs/images/app-store/emby-permissions-host-mounts.webp">
@@ -134,7 +134,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "url": "https://www.zimaspace.com/docs/logo.svg"
         }
       },
-      "datePublished": "2026-12-10T09:25:48.261Z"
+      "datePublished": "2026-12-11T11:01:51.729Z"
     }
   </script>
 
@@ -397,10 +397,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/app-store/emby-permissions-root-ownership.webp" alt="宿主机终端显示 EmbyMedia 和 EmbyBackups 归 root 所有，权限为 755"></span></p>
 <p>如图所示，<strong>EmbyMedia</strong> 和 <strong>EmbyBackups</strong> 均归 <strong>root</strong> 所有，权限为 <strong>755</strong>，这意味着只有 root 拥有写入权限。如果 Emby 以其他用户运行，就无法将 NFO 文件、海报或备份保存到这些目录。</p>
 <h3 id="2-确认-Emby-使用的-UID-x2F-GID" class="article-heading">2. 确认 Emby 使用的 UID&#x2F;GID<a class="article-anchor" href="#2-确认-Emby-使用的-UID-x2F-GID" aria-hidden="true"></a></h3><p>在 <strong>ZimaOS 宿主机终端或 SSH 会话</strong>中运行以下命令：</p>
-<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">docker ps</span><br></pre></td></tr></table></div></figure>
+<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">sudo docker ps</span><br></pre></td></tr></table></div></figure>
 
 <p>找到 Emby 容器名称，然后运行以下命令，将 <code class="chip">emby</code> 替换为实际名称：</p>
-<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">docker top emby -eo user,pid,uid,gid,cmd</span><br></pre></td></tr></table></div></figure>
+<figure class="highlight bash code-block code-block--highlighted"><div class="doc-table-scroll code-block__scroller" tabindex="0"><table><tr><td class="code"><pre><span class="line">sudo docker top emby -eo user,pid,uid,gid,cmd</span><br></pre></td></tr></table></div></figure>
 
 <p>找到包含 <code class="chip">EmbyServer</code> 的进程，记下它的 UID 和 GID。</p>
 <p class="doc-figures"><span class="doc-figure-frame"><img src="/docs/images/app-store/emby-permissions-process-uid-gid.webp" alt="Emby 容器进程列表中标出的 EmbyServer 进程 UID 1000 和 GID 100"></span></p>
@@ -413,7 +413,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <footer class="article-footer">
-      <time class="article-footer-updated" datetime="2026-12-10T09:25:48.261Z" itemprop="dateModified">最后更新：2026-12-10</time>
+      <time class="article-footer-updated" datetime="2026-12-11T11:01:51.729Z" itemprop="dateModified">最后更新：2026-12-11</time>
       <nav class="doc-pagenav"><a class="doc-pagenav__item doc-pagenav__item--prev" href="/docs/zh/zimaos/app-store/setup-emby-server"><span class="doc-pagenav__label"><span class="doc-pagenav__arrow" aria-hidden="true"></span>上一篇</span><span class="doc-pagenav__title">Emby 服务器</span></a><a class="doc-pagenav__item doc-pagenav__item--next" href="/docs/zh/zimaos/app-store/komga-setup"><span class="doc-pagenav__label">下一篇<span class="doc-pagenav__arrow" aria-hidden="true"></span></span><span class="doc-pagenav__title">Komga</span></a></nav>
     </footer>
   </main>
