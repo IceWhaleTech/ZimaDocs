@@ -50,6 +50,20 @@ tip: Top bar fixed format, do not delete. description is the article description
 
 ---
 
+### HomeAutomation AppStore
+
+> 让家更智能的扩展应用：MQTT、Zigbee、NVR、时序数据库、反向代理等。
+
+| 项目 | 详情 |
+| --- | --- |
+| **维护者** | mr-manuel |
+| **商店源** | `https://cdn.jsdelivr.net/gh/mr-manuel/CasaOS-HomeAutomation-AppStore@gh-pages/store.json` |
+| **链接** | [打开商店源](https://cdn.jsdelivr.net/gh/mr-manuel/CasaOS-HomeAutomation-AppStore@gh-pages/store.json) · [GitHub仓库](https://github.com/mr-manuel/CasaOS-HomeAutomation-AppStore) |
+
+
+
+---
+
 ## 关于此列表
 
 > 这是一个社区发现页面，并非正式推荐列表。

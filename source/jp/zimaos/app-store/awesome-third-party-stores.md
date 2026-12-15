@@ -50,6 +50,20 @@ tip: Top bar fixed format, do not delete. description is the article description
 
 ---
 
+### HomeAutomation AppStore
+
+> スマートホームのための追加アプリ：MQTT、Zigbee、NVR、時系列データベース、リバースプロキシなど。
+
+| 項目 | 詳細 |
+| --- | --- |
+| **メンテナー** | mr-manuel |
+| **ストアソース** | `https://cdn.jsdelivr.net/gh/mr-manuel/CasaOS-HomeAutomation-AppStore@gh-pages/store.json` |
+| **リンク** | [ストアソースを開く](https://cdn.jsdelivr.net/gh/mr-manuel/CasaOS-HomeAutomation-AppStore@gh-pages/store.json) · [GitHubリポジトリ](https://github.com/mr-manuel/CasaOS-HomeAutomation-AppStore) |
+
+
+
+---
+
 ## このリストについて
 
 > これはコミュニティ発見ページであり、公式の推奨リストではありません。
