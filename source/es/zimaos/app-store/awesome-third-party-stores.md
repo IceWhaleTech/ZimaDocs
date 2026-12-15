@@ -50,6 +50,20 @@ tip: Top bar fixed format, do not delete. description is the article description
 
 ---
 
+### HomeAutomation AppStore
+
+> Aplicaciones adicionales para hacer tu hogar inteligente: MQTT, Zigbee, NVR, bases de datos de series temporales, proxies inversos y más.
+
+| Elemento | Detalles |
+| --- | --- |
+| **Mantenedor** | mr-manuel |
+| **Fuente de la Tienda** | `https://cdn.jsdelivr.net/gh/mr-manuel/CasaOS-HomeAutomation-AppStore@gh-pages/store.json` |
+| **Enlaces** | [Abrir Fuente de la Tienda](https://cdn.jsdelivr.net/gh/mr-manuel/CasaOS-HomeAutomation-AppStore@gh-pages/store.json) · [Repositorio GitHub](https://github.com/mr-manuel/CasaOS-HomeAutomation-AppStore) |
+
+
+
+---
+
 ## Acerca de Esta Lista
 
 > Esta es una página de descubrimiento comunitario, no una lista de respaldo formal.
