@@ -19,7 +19,7 @@ tip: Do not remove this front matter block. The description field is used for th
 ## 准备工作
 开始前，请准备以下设备：
 - 运行 ZimaOS v1.5.3 或更高版本的 NAS 或服务器  
-- 支持 USB 通信的 UPS（例如常见的 APC 或 Santak 消费级 USB UPS）
+- 支持 USB 通信、并可使用 `usbhid-ups` 驱动的 UPS（例如常见的 APC 或 Santak 消费级 USB UPS）。请参阅 [UPS 兼容性列表](../hardware/ups-compatibility-list)。
 
 ---
 ## 第一步 – 连接 UPS 硬件
@@ -43,6 +43,8 @@ tip: Do not remove this front matter block. The description field is used for th
 |------|------|
 | **UPS 类型** | 选择通信方式。目前 ZimaOS 仅支持 **USB-UPS**。 |
 | **UPS 设备** | 选择 ZimaOS 检测到的 UPS 型号。 |
+
+**如果你的 UPS 不在列表中：** ZimaOS 只列出使用 `usbhid-ups` 驱动的 UPS。许多低价 UPS 通过 USB 转串口芯片（例如 USB ID `0665:5161`）使用 Megatec/Q1 协议，需要另一个驱动（`nutdrv_qx`）。对于这类 UPS，窗口会显示 **No available options**，ZimaOS 无法通过网页界面管理它。
 
 ---
 ## 第四步 – 设置停电行为

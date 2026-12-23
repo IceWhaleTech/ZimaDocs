@@ -20,7 +20,7 @@ Este guia mostra como **conectar**, **ativar** e **configurar** uma UPS no ZimaO
 ## Requisitos  
 Antes de começar, prepare o seguinte:  
 - Um NAS ou servidor a correr o ZimaOS v1.5.3 ou versão posterior  
-- Uma UPS compatível com USB que possa comunicar via USB (Por exemplo, modelos comuns de consumo como APC ou Santak que suportam USB)
+- Uma UPS compatível com USB que possa comunicar via USB e funcione com o controlador `usbhid-ups` (Por exemplo, modelos comuns de consumo como APC ou Santak que suportam USB). Consulte a [lista de compatibilidade de UPS](../hardware/ups-compatibility-list).
 
 ---
 
@@ -47,6 +47,8 @@ Verá campos como:
 |---------------|-----------|  
 | **Tipo de UPS** | Selecione o método de comunicação. Atualmente, o ZimaOS só suporta **USB-UPS**. |  
 | **Dispositivo UPS** | Selecione o modelo de UPS que o ZimaOS detectou. |
+
+**Se a sua UPS não aparecer na lista:** o ZimaOS só mostra as UPS que usam o controlador `usbhid-ups`. Muitas UPS económicas usam o protocolo Megatec/Q1 através de um chip USB-série (por exemplo, ID USB `0665:5161`) e precisam de outro controlador (`nutdrv_qx`). Com uma UPS destas, a janela mostra **No available options** e o ZimaOS não a consegue gerir a partir da interface web.
 
 ---
 
